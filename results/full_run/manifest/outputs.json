@@ -1,0 +1,198 @@
+{
+  "F1.1": {
+    "caption": "Figure 1.1. Excess similarity loss D (top-5 Jaccard) with 95 percent bootstrap intervals for GNNExplainer and PGExplainer at 3, 6 and 10 percent noise, on clean-correct scenarios with unchanged predictions, with the common-survivor curve shown separately by a dashed line.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F1.2": {
+    "caption": "Figure 1.2. GATv2 and MLP accuracy, macro-F1 and flip rate on all scenario realizations, beside mean D on the primary population, across noise levels; separate panels with their own denominators show whether explanation change appears at lower noise levels than prediction change.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T1.1": {
+    "caption": "Table 1.1. Noise results per explainer: eligible scenarios, clean reference B, mean perturbed similarity T, D with 95 percent bootstrap interval, and Holm-adjusted p-value within the 16-contrast primary family.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T1.2": {
+    "caption": "Table 1.2. D by fault family (line-to-ground, line-to-line, double-line-to-ground, three-phase) and noise level, showing whether some fault types make explanations more fragile (exploratory).",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F2.1": {
+    "caption": "Figure 2.1. Mean D for both explainers with 25 (clean reference, D = 0 by definition), 20, 15 and 10 PMUs available, with the fraction of the 130 feeder buses measured on a secondary axis, a fixed common-survivor curve and a prediction-accuracy panel with scenario-bootstrap 95 percent intervals.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F2.2": {
+    "caption": "Figure 2.2. Per-draw explanation change grouped by hop distance from the faulted bus to the nearest lost PMU, aggregated within scenario and distance bin, shown separately for 20, 40 and 60 percent loss (not applicable to the clean condition).",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T2.1": {
+    "caption": "Table 2.1. PMU-loss results per explainer: eligible scenarios and realizations, flip rate, B, perturbed similarity T, D with 95 percent interval and Holm-adjusted p-value.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T2.2": {
+    "caption": "Table 2.2. Observability and coverage for all 25 zones: PMUs remaining (20, 15, 10 of 25; 15.4, 11.5 and 7.7 percent of the 130 buses), clean-correct scenarios, and eligible scenarios and realizations per loss level, as a check on survivor bias.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F3.1": {
+    "caption": "Figure 3.1. The nominal feeder and the two reconfiguration cases of [@P12] (open 18-135 or 97-197, close 151-300), with PMU positions and the frozen nominal zones; real topology, schematic coordinates.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F3.2": {
+    "caption": "Figure 3.2. D per explainer for each reconfiguration under both exposure definitions: top, the re-routed section (source path from bus 150 changes) versus all other buses; bottom, nominal distance of at most two hops to any opened or closed switch endpoint versus farther. Boxes show distinct eligible scenarios and are descriptive where a group has fewer than 15; an unchanged source path does not imply electrically unaffected buses.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T3.1": {
+    "caption": "Table 3.1. Configuration definitions and validity: switch states, active buses and adjacencies, and paired sample sizes. Exclusions are listed with their reasons; a separate nominal PMU-visibility ledger reports valid/invisible/excluded scenarios by zone anchor and fault family.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T3.2": {
+    "caption": "Table 3.2. Accuracy, macro-F1 and flip rate for GATv2 and MLP, and D per explainer, for the nominal feeder and both reconfiguration cases, including scenario-bootstrap prediction intervals and paired changes; training-seed SD is separate.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F4.1": {
+    "caption": "Figure 4.1. Explanation change for scenario realizations with unchanged correct, unchanged wrong and changed predictions, across all perturbation conditions; changed-prediction values are descriptive.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F4.2": {
+    "caption": "Figure 4.2. Per-scenario explanation similarity against the change in clean-class probability, coloured by perturbation axis.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T4.1": {
+    "caption": "Table 4.1. Decision-outcome counts per condition by scenario realization, with the number of distinct base scenarios in each group (UC: unchanged correct, UW: unchanged wrong, CP: changed prediction). Distinct counts need not sum to S, because one scenario can fall into different groups across draws.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T4.2": {
+    "caption": "Table 4.2. Flip rate and D with intervals for every condition, marking those with a flip rate of 5 percent or less (threshold fixed in advance; descriptive screening, not an equivalence test).",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F5.1": {
+    "caption": "Figure 5.1. UC primary: cross-explainer agreement between GNNExplainer and PGExplainer, top-5 Jaccard and Spearman correlation, for the clean condition and every perturbation condition.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F5.2": {
+    "caption": "Figure 5.2. UC primary: cross-explainer agreement beside each explainer's within-method repetition agreement and the random and degree-based references, for the clean condition, the highest noise and PMU-loss levels and both reconfiguration cases.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T5.1": {
+    "caption": "Table 5.1. UC (primary) and all-explained-input populations: mean cross-explainer Jaccard and Spearman correlation, each with a 95 percent interval, and the number of undefined correlations, for all nine conditions.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T5.2": {
+    "caption": "Table 5.2. Paired change in agreement between clean and each perturbed condition, with metric-specific paired/unpaired counts and intervals for UC and all explained inputs (exploratory).",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F6.1": {
+    "caption": "Figure 6.1. Distribution of mean hop distance from the top-5 buses to the faulted bus for each explainer and its own uniform/receptive-field references (field references undefined above capacity), plus degree, clean and under every perturbation, computed on the active graph of each condition.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F6.2": {
+    "caption": "Figure 6.2. One preselected clean-correct scenario drawn on the feeder graph with derived bus scores, the faulted bus and the PMU set, clean and at high PMU loss.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T6.1": {
+    "caption": "Table 6.1. UC mean hop distance, median hop distance and within-one-hop fraction per explainer and reference ranking for all nine conditions, with exploratory paired condition-minus-clean and explainer-minus-reference contrasts.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T6.2": {
+    "caption": "Table 6.2. Secondary edge diagnostic: base predicted-class probability and its change when the top 10, 20 or 30 percent of edges (13, 26, 39 of 129) are kept or removed, for both explainers and for random and degree-derived rankings at the same sparsity. If the budget does not allow this diagnostic, it is replaced by an explanation-support table computed from cached masks.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F7.1": {
+    "caption": "Figure 7.1. Main D and proximity results recomputed for K = 3, 5 and 10 from cached masks.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "F7.2": {
+    "caption": "Figure 7.2. Explainer randomness: spread of clean similarity across GNNExplainer optimisation seeds and PGExplainer fits, same-fit versus cross-fit PGExplainer stability, the five leave-one-repetition-out recomputations of D, exactly-zero arc support and clean zone-argmax diagnostics.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T7.1": {
+    "caption": "Table 7.1. Sign and size of every main effect of RQ1 to RQ6 at K = 3, 5 and 10, with five leave-one-repetition-out values and their range (reference rankings excluded), metric-specific counts, PGExplainer same-fit versus cross-fit diagnostics and zero-gradient support notes.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  },
+  "T7.2": {
+    "caption": "Table 7.2. Prediction baselines and run-time budget: three-seed mean and standard deviation of accuracy and macro-F1 for GATv2 and MLP and the majority-class reference in every condition, and example run times per pipeline stage. Scenario-bootstrap prediction intervals and paired changes are separate from training-seed SD. Run times are measured for this run.",
+    "scale": "full",
+    "stamp": "",
+    "missing_analysis": [],
+    "status": "rendered"
+  }
+}

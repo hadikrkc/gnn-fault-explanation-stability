@@ -1,0 +1,9 @@
+condition,CP_realizations,UC_realizations,UW_realizations,CP_scenarios,UC_scenarios,UW_scenarios
+noise_3,3,4,10,3,4,10
+noise_6,6,4,7,6,4,7
+noise_10,7,3,7,7,3,7
+loss_5,4,3,10,4,3,10
+loss_10,8,3,6,8,3,6
+loss_15,11,0,6,11,0,6
+case1,7,4,6,7,4,6
+case2,5,5,7,5,5,7

@@ -1,0 +1,9 @@
+explainer,condition,definition,status,n_parent,uc_D_undefined,n_exposed,n_comparison,zones_exposed,zones_comparison,D_exposed,D_comparison
+gnnexplainer,case1,rerouted,descriptive,4,0,1,3,8,5;16;18,-0.06150793650793654,0.033994708994709
+gnnexplainer,case1,near_switch,descriptive,4,0,1,3,8,5;16;18,-0.06150793650793654,0.033994708994709
+gnnexplainer,case2,rerouted,descriptive,5,0,0,5,,2;5;8;16;18,,-0.01853174603174602
+gnnexplainer,case2,near_switch,descriptive,5,0,0,5,,2;5;8;16;18,,-0.01853174603174602
+pgexplainer,case1,rerouted,descriptive,4,0,1,3,8,5;16;18,0.0,0.0
+pgexplainer,case1,near_switch,descriptive,4,0,1,3,8,5;16;18,0.0,0.0
+pgexplainer,case2,rerouted,descriptive,5,0,0,5,,2;5;8;16;18,,0.1308333333333334
+pgexplainer,case2,near_switch,descriptive,5,0,0,5,,2;5;8;16;18,,0.1308333333333334

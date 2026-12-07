@@ -1,0 +1,4 @@
+configuration,opened,closed,buses,adjacencies,test_scenarios,valid,paired_with_nominal,exclusions
+nominal,151-300; 54-94 (normally open),none,130,129,32,31,31,fault_without_effect: 1
+case1,18-135,151-300,130,129,32,31,31,fault_without_effect: 1
+case2,97-197,151-300,130,129,32,31,31,fault_without_effect: 1

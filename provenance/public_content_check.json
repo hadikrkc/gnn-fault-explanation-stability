@@ -1,0 +1,6 @@
+{
+  "archive_text_files_checked": 108,
+  "recognised_credential_or_student_identifier_findings": [],
+  "scope": "Recognised format scan and known identifier; not a universal secret-detection guarantee. No credential values recorded.",
+  "fixture_sanitization": "Local development path removed from tests/fixtures/render_smoke/manifest/config.json; numerical values unchanged."
+}

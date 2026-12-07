@@ -1,0 +1,26 @@
+{
+  "mask_gradients": {
+    "max_abs_gradient": 0.0046470132656395435,
+    "nonzero_arcs": 121
+  },
+  "no_added_edges": true,
+  "pg_determinism": true,
+  "gnn_variation": {
+    "max_arc_range": 0.5220258235931396,
+    "seeds": [
+      886017648041601548,
+      5894685017119097602,
+      1269022607519730576,
+      590640293388219325,
+      6172809413260711495
+    ]
+  },
+  "leaf_isolated": {
+    "node": 1,
+    "leaf_gnn_score": 0.0,
+    "leaf_pg_score": 1.619553795802069e-17,
+    "isolated_gnn_score": 0.0,
+    "isolated_pg_score": 0.0,
+    "isolated_root_logit_change": 0.0
+  }
+}

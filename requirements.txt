@@ -1,0 +1,15 @@
+# Portable execution dependencies, not a bitwise-reproduction lock.
+numpy
+scipy
+pandas
+matplotlib
+torch>=2.6,<3
+torch-geometric==2.6.1
+OpenDSSDirect.py==0.9.4
+dss-python==0.15.7
+statsmodels
+pyarrow
+nbformat
+nbclient
+ipykernel
+pytest

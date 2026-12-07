@@ -1,0 +1,165 @@
+{
+  "passed": 31,
+  "total": 31,
+  "draft": true,
+  "checks": [
+    {
+      "name": "manifest file set matches package",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all recorded SHA-256 values match",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original full-run archive unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original ZIP CRC",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original ZIP unique and safe paths",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original ZIP contains2286 files",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all extracted numerical table bytes match original",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original manifest config",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original manifest model_selection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original manifest pg_selection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original manifest environment",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original manifest scenarios",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original manifest simulation_status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "recorded scientific audit96/96 (not rerun)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "13 source modules",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "notebooks/thesis_experiments.ipynb all13 embedded modules match sources",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "notebooks/thesis_experiments.ipynb no error outputs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "notebooks/thesis_experiments.ipynb remote backup disabled by default",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "notebooks/thesis_experiments.smoke.ipynb all13 embedded modules match sources",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "notebooks/thesis_experiments.smoke.ipynb no error outputs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "notebooks/thesis_experiments.smoke.ipynb remote backup disabled by default",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "notebooks/executed/thesis_experiments.kaggle.reviewed.ipynb all13 embedded modules match sources",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "notebooks/executed/thesis_experiments.kaggle.reviewed.ipynb no error outputs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "executed derivative retains14 inline figures",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "executed derivative disclosed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all28 planned outputs rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "field-reference caption corrected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "local Markdown links resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no recognised credential strings",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no student identifier in public text",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no literature, submission, environment or private history folders",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "files": 205,
+  "bytes": 65331367,
+  "scope": "Package/source/record integrity only; no scientific experiment rerun."
+}

@@ -1,0 +1,104 @@
+{
+  "gatv2": [
+    {
+      "seed": 3295745420264079758,
+      "loader_seed": 7104037751047169537,
+      "seed_index": 0,
+      "grid_index": 2,
+      "best_epoch": 90,
+      "val_macro_f1": 0.7626313620707122,
+      "validation": {
+        "accuracy": 0.746875,
+        "macro_f1": 0.7626313620707122,
+        "n": 320
+      },
+      "parameters": 29249,
+      "seconds": 467.0791186849999,
+      "checkpoint": "/tmp/thesis_run/thesis_results/cache/gatv2_grid2_seed0.pt"
+    },
+    {
+      "seed": 4090558464340278906,
+      "loader_seed": 3300514673745301335,
+      "seed_index": 1,
+      "grid_index": 2,
+      "best_epoch": 92,
+      "val_macro_f1": 0.7834870767271523,
+      "validation": {
+        "accuracy": 0.75625,
+        "macro_f1": 0.7834870767271523,
+        "n": 320
+      },
+      "parameters": 29249,
+      "seconds": 471.66968010699975,
+      "checkpoint": "/tmp/thesis_run/thesis_results/cache/gatv2_grid2_seed1.pt"
+    },
+    {
+      "seed": 7711294639282769644,
+      "loader_seed": 1482867279358570705,
+      "seed_index": 2,
+      "grid_index": 2,
+      "best_epoch": 159,
+      "val_macro_f1": 0.79844557883941,
+      "validation": {
+        "accuracy": 0.775,
+        "macro_f1": 0.79844557883941,
+        "n": 320
+      },
+      "parameters": 29249,
+      "seconds": 743.4156077000002,
+      "checkpoint": "/tmp/thesis_run/thesis_results/cache/gatv2_grid2_seed2.pt"
+    }
+  ],
+  "mlp": [
+    {
+      "seed": 2893849760101228158,
+      "loader_seed": 6051095775750589576,
+      "seed_index": 0,
+      "grid_index": 0,
+      "best_epoch": 154,
+      "val_macro_f1": 0.8063379825228014,
+      "validation": {
+        "accuracy": 0.79375,
+        "macro_f1": 0.8063379825228014,
+        "n": 320
+      },
+      "parameters": 55993,
+      "seconds": 72.86182822999945,
+      "checkpoint": "/tmp/thesis_run/thesis_results/cache/mlp_grid0_seed0.pt"
+    },
+    {
+      "seed": 3718370839204711356,
+      "loader_seed": 3443278078295670587,
+      "seed_index": 1,
+      "grid_index": 0,
+      "best_epoch": 212,
+      "val_macro_f1": 0.822236427394947,
+      "validation": {
+        "accuracy": 0.834375,
+        "macro_f1": 0.822236427394947,
+        "n": 320
+      },
+      "parameters": 55993,
+      "seconds": 96.4990043810003,
+      "checkpoint": "/tmp/thesis_run/thesis_results/cache/mlp_grid0_seed1.pt"
+    },
+    {
+      "seed": 6576266831748022702,
+      "loader_seed": 3808700993077920397,
+      "seed_index": 2,
+      "grid_index": 0,
+      "best_epoch": 119,
+      "val_macro_f1": 0.7824277353213556,
+      "validation": {
+        "accuracy": 0.78125,
+        "macro_f1": 0.7824277353213556,
+        "n": 320
+      },
+      "parameters": 55993,
+      "seconds": 58.17079873900002,
+      "checkpoint": "/tmp/thesis_run/thesis_results/cache/mlp_grid0_seed2.pt"
+    }
+  ],
+  "explanation_seed_index": 1,
+  "majority_zone": 2
+}

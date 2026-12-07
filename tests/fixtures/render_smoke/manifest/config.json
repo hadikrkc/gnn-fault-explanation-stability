@@ -1,0 +1,36 @@
+{
+  "scale": "smoke",
+  "root_seed": 20261027,
+  "feeder_dir": "<DEVELOPMENT_WORKSPACE>/feeders/ieee123",
+  "draws_per_cell": 1,
+  "dev_extra_draws": 0,
+  "split_ratio": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "explain_per_zone": 1,
+  "perturb_repeats": 1,
+  "explain_repeats": 5,
+  "top_k": 5,
+  "k_sensitivity": [
+    3,
+    10
+  ],
+  "bootstrap": 200,
+  "load_range": [
+    0.5,
+    1.3
+  ],
+  "sim_retries": 1,
+  "zones": null,
+  "model": {
+    "epochs": 5,
+    "grid": "minimal"
+  },
+  "explain": {
+    "gnn_epochs": 20,
+    "pg_epochs": 2,
+    "pg_grid": "minimal"
+  }
+}

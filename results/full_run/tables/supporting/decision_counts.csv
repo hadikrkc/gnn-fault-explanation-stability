@@ -1,0 +1,9 @@
+condition,CP_realizations,UC_realizations,UW_realizations,CP_scenarios,UC_scenarios,UW_scenarios
+noise_3,95,172,33,57,73,17
+noise_6,144,132,24,76,67,16
+noise_10,192,89,19,87,50,13
+loss_5,66,187,47,53,79,21
+loss_10,125,142,33,78,71,19
+loss_15,189,89,22,95,58,14
+case1,49,46,5,49,46,5
+case2,22,67,11,22,67,11

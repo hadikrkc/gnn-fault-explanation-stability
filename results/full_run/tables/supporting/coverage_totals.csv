@@ -1,0 +1,5 @@
+condition,pmus_remaining,buses_measured_fraction,sample_scenarios,clean_correct,eligible_scenarios,eligible_realizations,zone,zones_with_eligible
+clean,25,0.19230769230769232,100,79,79,79,all,23
+loss_5,20,0.15384615384615385,100,79,79,187,all,23
+loss_10,15,0.11538461538461539,100,79,71,142,all,22
+loss_15,10,0.07692307692307693,100,79,58,89,all,21

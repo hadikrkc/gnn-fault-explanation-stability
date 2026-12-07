@@ -1,0 +1,11 @@
+{
+  "original_notebook_sha256": "e1f1ba833eed31dd099f81c4b677a57f00352761f60cdec31d19d6ad2355c843",
+  "reviewed_notebook_sha256": "1329f2f7a0a68df0b82d6e8779d8f4d361ec88d74f57be33f788e2d2cd12eb7d",
+  "old_caption": "Figure 6.1. Distribution of mean hop distance from the top-5 buses to the faulted bus for each explainer and its own uniform/receptive-field references (field size capped at capacity), plus degree, clean and under every perturbation, computed on the active graph of each condition.",
+  "new_caption": "Figure 6.1. Distribution of mean hop distance from the top-5 buses to the faulted bus for each explainer and its own uniform/receptive-field references (field references undefined above capacity), plus degree, clean and under every perturbation, computed on the active graph of each condition.",
+  "old_footer_sentence": "Field subsets are capped at two-hop field capacity.",
+  "new_footer_sentence": "Field references are undefined when requested sizes exceed two-hop field capacity.",
+  "source_diff_only_two_strings": true,
+  "data_hashes_unchanged": true,
+  "scope": "Presentation only; no refitting, resampling, new model execution or source-result overwrite."
+}

@@ -1,0 +1,32 @@
+{
+  "scale": "full",
+  "root_seed": 20261027,
+  "feeder_dir": "/tmp/thesis_run/feeder_ieee123",
+  "draws_per_cell": 10,
+  "dev_extra_draws": 0,
+  "split_ratio": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "explain_per_zone": 4,
+  "perturb_repeats": 3,
+  "explain_repeats": 5,
+  "top_k": 5,
+  "k_sensitivity": [
+    3,
+    10
+  ],
+  "bootstrap": 2000,
+  "load_range": [
+    0.5,
+    1.3
+  ],
+  "sim_retries": 1,
+  "zones": null,
+  "model": {
+    "epochs": 300,
+    "patience": 30
+  },
+  "explain": {}
+}

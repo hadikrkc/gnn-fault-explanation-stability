@@ -1,0 +1,13 @@
+explainer,condition,base_id,zone,distance_bin,near,D_draw,draws
+gnnexplainer,loss_10,S00054,5,2,True,0.002777777777777775,1
+gnnexplainer,loss_10,S00078,8,1,True,0.0,1
+gnnexplainer,loss_10,S00171,18,3,False,0.012301587301587313,1
+gnnexplainer,loss_5,S00054,5,5+,False,-0.00555555555555555,1
+gnnexplainer,loss_5,S00078,8,1,True,0.010515873015873034,1
+gnnexplainer,loss_5,S00171,18,3,False,-0.040873015873015894,1
+pgexplainer,loss_10,S00054,5,2,True,0.5714285714285714,1
+pgexplainer,loss_10,S00078,8,1,True,0.3333333333333335,1
+pgexplainer,loss_10,S00171,18,3,False,0.24761904761904774,1
+pgexplainer,loss_5,S00054,5,5+,False,0.0,1
+pgexplainer,loss_5,S00078,8,1,True,0.3333333333333335,1
+pgexplainer,loss_5,S00171,18,3,False,0.43809523809523804,1

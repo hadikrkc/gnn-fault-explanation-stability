@@ -1,0 +1,35 @@
+{
+  "run_date": "2026-12-02",
+  "release_prepared": "2026-12-07",
+  "version": "1.0.0",
+  "original_results_archive_sha256": "62caf7e61a7db7cbe9929b11e9a24db213c9b2714108d489abfdeb04bc830a48",
+  "original_executed_notebook_sha256": "e1f1ba833eed31dd099f81c4b677a57f00352761f60cdec31d19d6ad2355c843",
+  "reviewed_notebook_origin_sha256": "1329f2f7a0a68df0b82d6e8779d8f4d361ec88d74f57be33f788e2d2cd12eb7d",
+  "public_reviewed_notebook_sha256": "286c24a41598b00075d08e3696295bcef6b0ee56c2c87e7fae92cf12eb621a68",
+  "prepared_notebooks": [
+    {
+      "file": "notebooks/thesis_experiments.ipynb",
+      "origin_file_sha256": "f3636ee5a316eb001c0946c8553566ddd117971dac358c200789cebfaacd34c1",
+      "public_sha256": "c99f2d24d66294ad297026cfdb4e96f3bafd6467aa7d73375b689e7903120a34",
+      "changed_code_cells": [
+        21
+      ]
+    },
+    {
+      "file": "notebooks/thesis_experiments.smoke.ipynb",
+      "origin_file_sha256": "09c5913ee95fb21e3a3cac0bf7e16b74db81fd22cff80b7854e535709ae31fe6",
+      "public_sha256": "0041dde8179f06c3ac12b3847457c84ce5eb34ec5a7c4d46f1ccfe8859384e30",
+      "changed_code_cells": [
+        21
+      ]
+    }
+  ],
+  "result_policy": "Only the completed full run; no smoke/local/failed results pooled.",
+  "presentation_corrections": [
+    "F6.1 external caption: field references undefined above capacity",
+    "F7.1 footer: same policy; corrected separate PDF/PNG"
+  ],
+  "doi": "10.5281/zenodo.24930846",
+  "doi_status": "RESERVED, NOT YET PUBLISHED",
+  "github_expected": "https://github.com/hadikrkc/gnn-fault-explanation-stability"
+}

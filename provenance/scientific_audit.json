@@ -1,0 +1,1469 @@
+{
+  "checks": [
+    {
+      "name": "full frozen configuration",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique scenario IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parents do not cross splits",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "100 preselected held-out scenarios",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four explanation scenarios in all 25 zones",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "simulation exclusions explicitly logged",
+      "passed": true,
+      "detail": {
+        "ok": 2823,
+        "excluded": 73
+      }
+    },
+    {
+      "name": "valid manifest flags match simulation status nominal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "valid manifest flags match simulation status case1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "valid manifest flags match simulation status case2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fault physics and intact recovery gates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PG train/validation/test disjoint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PG validation identity matches manifest",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PG clean-training identity matches manifest",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "median-validation explanation seed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PG objective components reconcile",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PG selected minimum admissible validation objective",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "21000 unique mask records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mask methods each have 10500 records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five repetitions per method/input",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete 2100 input grid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selected model predictions unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all raw masks finite probability vectors and correct dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reverse arcs and per-configuration graph identities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "independent edge-to-bus reconstruction",
+      "passed": true,
+      "detail": {
+        "max_abs_error": 2.9802322387695312e-08
+      }
+    },
+    {
+      "name": "mask targets match selected model current predictions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "GNN optimization seeds unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PG seeds identify five reused fitted networks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "graph connected tree nominal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "graph connected tree case1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "graph connected tree case2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all 12000 draw population labels match",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "raw-cache B draw values",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "raw-cache T draw values",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PG same-fit stability from raw masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all UC scenario-level D from raw masks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "active-graph independent hop_mean",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "active-graph independent within_one_hop",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "primary statistics K3 gnnexplainer noise_3",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 gnnexplainer noise_6",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 gnnexplainer noise_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 gnnexplainer loss_5",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 gnnexplainer loss_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 gnnexplainer loss_15",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 gnnexplainer case1",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 gnnexplainer case2",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 pgexplainer noise_3",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 pgexplainer noise_6",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 pgexplainer noise_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 pgexplainer loss_5",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 pgexplainer loss_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 pgexplainer loss_15",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 pgexplainer case1",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K3 pgexplainer case2",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 gnnexplainer noise_3",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 gnnexplainer noise_6",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 gnnexplainer noise_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 gnnexplainer loss_5",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 gnnexplainer loss_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 gnnexplainer loss_15",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 gnnexplainer case1",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 gnnexplainer case2",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 pgexplainer noise_3",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 pgexplainer noise_6",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 pgexplainer noise_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 pgexplainer loss_5",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 pgexplainer loss_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 pgexplainer loss_15",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 pgexplainer case1",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K5 pgexplainer case2",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 gnnexplainer noise_3",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 gnnexplainer noise_6",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 gnnexplainer noise_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 gnnexplainer loss_5",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 gnnexplainer loss_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 gnnexplainer loss_15",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 gnnexplainer case1",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 gnnexplainer case2",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 pgexplainer noise_3",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 pgexplainer noise_6",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 pgexplainer noise_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 pgexplainer loss_5",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 pgexplainer loss_10",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 pgexplainer loss_15",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 pgexplainer case1",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "primary statistics K10 pgexplainer case2",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "cross-method jaccard from raw scores",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cross-method spearman from raw scores",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "220 paired proximity contrast point estimates and denominators",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "source-path rerouting flags case1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nominal switch-proximity flags case1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source-path rerouting flags case2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nominal switch-proximity flags case2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "80 K5 leave-one-repetition-out mean D values from raw masks",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "all 63 prediction summaries from raw predictions",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "H4 uses all held-out selected-model pairs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "RQ3 less-than-15 rule respected",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 96,
+  "total": 96,
+  "split_counts": {
+    "train": 1554,
+    "test": 338,
+    "val": 328
+  },
+  "scenario_count": 2220,
+  "simulation_count": 2896,
+  "mask_records": 21000,
+  "shards": 2100,
+  "explanation_scenarios": 100,
+  "pg": {
+    "admissibility": "masked CE below the no-edge CE and at least 0.5 of validation graphs with >= top_k (5) buses above 1e-06 and a nonconstant bus vector",
+    "admissible": [
+      true,
+      true,
+      true
+    ],
+    "candidate_components": [
+      {
+        "validation_ce": 0.992642703626227,
+        "validation_entropy": 0.03240023856051266,
+        "validation_size": 0.09870721818666713
+      },
+      {
+        "validation_ce": 0.9603413066345787,
+        "validation_entropy": 0.032711399872787296,
+        "validation_size": 0.11639543235796808
+      },
+      {
+        "validation_ce": 0.9509843857966171,
+        "validation_entropy": 0.03270308312028646,
+        "validation_size": 0.12820504384729334
+      }
+    ],
+    "candidate_informative_share": [
+      0.56875,
+      0.65,
+      0.675
+    ],
+    "candidate_objectives": [
+      1.1237501602945847,
+      1.1094481391087174,
+      1.1118925108853728
+    ],
+    "component_scope": "mean over clean validation graphs and five fits; weighted size/entropy",
+    "empty_mask_ce": 1.336757321693426,
+    "pg_degenerate": false,
+    "repetitions": 5,
+    "selected_grid_index": 1,
+    "selection": "mean clean-validation objective over five fits among admissible candidates; grid order breaks ties"
+  },
+  "selected_model_seed": 1,
+  "primary": [
+    {
+      "explainer": "gnnexplainer",
+      "condition": "noise_3",
+      "K": 5,
+      "n": 73,
+      "estimate": 0.17408902297600928,
+      "ci_low": 0.12576221279988403,
+      "ci_high": 0.22628652288540985,
+      "p": 5.7477609314866146e-11,
+      "n_nonzero": 68,
+      "n_positive": 60,
+      "zone_estimate": 0.16282529618127442,
+      "zone_ci_low": 0.1265141728490913,
+      "zone_ci_high": 0.20076569509144232,
+      "p_holm": 8.04686530408126e-10
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "noise_6",
+      "K": 5,
+      "n": 67,
+      "estimate": 0.26302663270946847,
+      "ci_low": 0.20041655561478322,
+      "ci_high": 0.32436310510937366,
+      "p": 7.638141345540223e-11,
+      "n_nonzero": 64,
+      "n_positive": 57,
+      "zone_estimate": 0.24828210068246295,
+      "zone_ci_low": 0.20636501586343067,
+      "zone_ci_high": 0.2923055621453492,
+      "p_holm": 9.92958374920229e-10
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "noise_10",
+      "K": 5,
+      "n": 50,
+      "estimate": 0.29836640211640214,
+      "ci_low": 0.22794955357142854,
+      "ci_high": 0.37230651455026453,
+      "p": 1.3680484300948594e-08,
+      "n_nonzero": 48,
+      "n_positive": 43,
+      "zone_estimate": 0.3074129188712521,
+      "zone_ci_low": 0.2660447186397708,
+      "zone_ci_high": 0.34908279941027337,
+      "p_holm": 1.5048532731043454e-07
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "loss_5",
+      "K": 5,
+      "n": 79,
+      "estimate": 0.15929442100328176,
+      "ci_low": 0.12010959790034155,
+      "ci_high": 0.20197455168776368,
+      "p": 8.396008067237178e-09,
+      "n_nonzero": 75,
+      "n_positive": 62,
+      "zone_estimate": 0.15736235718119776,
+      "zone_ci_low": 0.12688564850759143,
+      "zone_ci_high": 0.19093230304903766,
+      "p_holm": 1.0075209680684614e-07
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "loss_10",
+      "K": 5,
+      "n": 71,
+      "estimate": 0.2782584395260451,
+      "ci_low": 0.22106736483717113,
+      "ci_high": 0.3359072374059169,
+      "p": 4.119230997967627e-14,
+      "n_nonzero": 69,
+      "n_positive": 64,
+      "zone_estimate": 0.28054803992303995,
+      "zone_ci_low": 0.2428103799653279,
+      "zone_ci_high": 0.3169432356802149,
+      "p_holm": 6.17884649695144e-13
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "loss_15",
+      "K": 5,
+      "n": 58,
+      "estimate": 0.4553634145228973,
+      "ci_low": 0.3776454456303594,
+      "ci_high": 0.5338276261174967,
+      "p": 2.295386103412511e-14,
+      "n_nonzero": 57,
+      "n_positive": 55,
+      "zone_estimate": 0.4727656263122533,
+      "zone_ci_low": 0.4230616706559167,
+      "zone_ci_high": 0.521892170834383,
+      "p_holm": 3.672617765460018e-13
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "case1",
+      "K": 5,
+      "n": 46,
+      "estimate": 0.242809696342305,
+      "ci_low": 0.16299236542443063,
+      "ci_high": 0.32571493271221524,
+      "p": 0.002887247974285856,
+      "n_nonzero": 42,
+      "n_positive": 31,
+      "zone_estimate": 0.30295095377332215,
+      "zone_ci_low": 0.25932903004037866,
+      "zone_ci_high": 0.34514234805764404,
+      "p_holm": 0.005774495948571712
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "case2",
+      "K": 5,
+      "n": 67,
+      "estimate": 0.2454720445392087,
+      "ci_low": 0.1892461798152097,
+      "ci_high": 0.30602982113243304,
+      "p": 2.775636864143019e-07,
+      "n_nonzero": 62,
+      "n_positive": 51,
+      "zone_estimate": 0.25250165343915343,
+      "zone_ci_low": 0.20999053406084658,
+      "zone_ci_high": 0.2965717179232804,
+      "p_holm": 2.2205094913144152e-06
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "noise_3",
+      "K": 5,
+      "n": 73,
+      "estimate": 0.03305830889092051,
+      "ci_low": 0.015935816919675955,
+      "ci_high": 0.05140114506875987,
+      "p": 0.02052693371370707,
+      "n_nonzero": 68,
+      "n_positive": 44,
+      "zone_estimate": 0.029723477275555108,
+      "zone_ci_low": 0.017559868015628026,
+      "zone_ci_high": 0.042629988937188695,
+      "p_holm": 0.02052693371370707
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "noise_6",
+      "K": 5,
+      "n": 67,
+      "estimate": 0.09477226994749621,
+      "ci_low": 0.06102907513922472,
+      "ci_high": 0.13197527631960548,
+      "p": 7.237175237417024e-07,
+      "n_nonzero": 66,
+      "n_positive": 53,
+      "zone_estimate": 0.08697180952963333,
+      "zone_ci_low": 0.06531396972827119,
+      "zone_ci_high": 0.10930278315915683,
+      "p_holm": 5.066022666191917e-06
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "noise_10",
+      "K": 5,
+      "n": 50,
+      "estimate": 0.18331149652011391,
+      "ci_low": 0.12603357324292233,
+      "ci_high": 0.24628925408657096,
+      "p": 1.163555804595262e-06,
+      "n_nonzero": 50,
+      "n_positive": 42,
+      "zone_estimate": 0.17841521177370115,
+      "zone_ci_low": 0.14077531838481358,
+      "zone_ci_high": 0.21840562430019506,
+      "p_holm": 6.9813348275715725e-06
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "loss_5",
+      "K": 5,
+      "n": 79,
+      "estimate": 0.06939376916681238,
+      "ci_low": 0.04767899301964765,
+      "ci_high": 0.09130834891879863,
+      "p": 7.069487542545679e-06,
+      "n_nonzero": 64,
+      "n_positive": 50,
+      "zone_estimate": 0.06968623411306547,
+      "zone_ci_low": 0.05094361863584328,
+      "zone_ci_high": 0.08899426274334493,
+      "p_holm": 2.8277950170182715e-05
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "loss_10",
+      "K": 5,
+      "n": 70,
+      "estimate": 0.12971441935657224,
+      "ci_low": 0.09521007181139231,
+      "ci_high": 0.16641887356779533,
+      "p": 1.6163814566157175e-07,
+      "n_nonzero": 60,
+      "n_positive": 50,
+      "zone_estimate": 0.13493336106721857,
+      "zone_ci_low": 0.10761428616763201,
+      "zone_ci_high": 0.16203017096577088,
+      "p_holm": 1.4547433109541458e-06
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "loss_15",
+      "K": 5,
+      "n": 54,
+      "estimate": 0.18250643086230464,
+      "ci_low": 0.12588929711416197,
+      "ci_high": 0.23407536426684555,
+      "p": 0.00034600114031491097,
+      "n_nonzero": 47,
+      "n_positive": 36,
+      "zone_estimate": 0.19809613157206282,
+      "zone_ci_low": 0.15853516077515423,
+      "zone_ci_high": 0.23852869832648554,
+      "p_holm": 0.0010380034209447329
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "case1",
+      "K": 5,
+      "n": 46,
+      "estimate": 0.15602978371218676,
+      "ci_low": 0.1154070672271866,
+      "ci_high": 0.19668243696911708,
+      "p": 1.7051434042514302e-08,
+      "n_nonzero": 44,
+      "n_positive": 40,
+      "zone_estimate": 0.17465382038966648,
+      "zone_ci_low": 0.1531207786922572,
+      "zone_ci_high": 0.19554984347030993,
+      "p_holm": 1.7051434042514302e-07
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "case2",
+      "K": 5,
+      "n": 67,
+      "estimate": 0.07381019017820852,
+      "ci_low": 0.04326274828738403,
+      "ci_high": 0.10604661650670721,
+      "p": 1.220851017613711e-06,
+      "n_nonzero": 53,
+      "n_positive": 44,
+      "zone_estimate": 0.07638554037660338,
+      "zone_ci_low": 0.05324538005277666,
+      "zone_ci_high": 0.10032839822616554,
+      "p_holm": 6.9813348275715725e-06
+    }
+  ],
+  "h4": [
+    {
+      "condition": "noise_3",
+      "flip_rate": 0.3423967774420947,
+      "flip_ok": false,
+      "explainers_D_above_zero": "gnnexplainer,pgexplainer",
+      "passes_screen": false,
+      "prediction_flips": 340,
+      "prediction_valid_pairs": 993,
+      "prediction_scenarios": 331,
+      "prediction_pairs_attempted": 993,
+      "prediction_pairs_missing": 0,
+      "gnnexplainer_D_n": 73,
+      "pgexplainer_D_n": 73,
+      "gnnexplainer_D_realizations": 172,
+      "pgexplainer_D_realizations": 172,
+      "gnnexplainer_D_ci_low": 0.12576221279988403,
+      "pgexplainer_D_ci_low": 0.015935816919675955,
+      "gnnexplainer_D_ci_high": 0.22628652288540985,
+      "pgexplainer_D_ci_high": 0.05140114506875987,
+      "interval_scope": "unadjusted equal-scenario percentile 95% interval, conditional on the selected GATv2 and realized explainer fits; descriptive screen"
+    },
+    {
+      "condition": "noise_6",
+      "flip_rate": 0.5055387713997986,
+      "flip_ok": false,
+      "explainers_D_above_zero": "gnnexplainer,pgexplainer",
+      "passes_screen": false,
+      "prediction_flips": 502,
+      "prediction_valid_pairs": 993,
+      "prediction_scenarios": 331,
+      "prediction_pairs_attempted": 993,
+      "prediction_pairs_missing": 0,
+      "gnnexplainer_D_n": 67,
+      "pgexplainer_D_n": 67,
+      "gnnexplainer_D_realizations": 132,
+      "pgexplainer_D_realizations": 131,
+      "gnnexplainer_D_ci_low": 0.20041655561478322,
+      "pgexplainer_D_ci_low": 0.06102907513922472,
+      "gnnexplainer_D_ci_high": 0.32436310510937366,
+      "pgexplainer_D_ci_high": 0.13197527631960548,
+      "interval_scope": "unadjusted equal-scenario percentile 95% interval, conditional on the selected GATv2 and realized explainer fits; descriptive screen"
+    },
+    {
+      "condition": "noise_10",
+      "flip_rate": 0.6344410876132931,
+      "flip_ok": false,
+      "explainers_D_above_zero": "gnnexplainer,pgexplainer",
+      "passes_screen": false,
+      "prediction_flips": 630,
+      "prediction_valid_pairs": 993,
+      "prediction_scenarios": 331,
+      "prediction_pairs_attempted": 993,
+      "prediction_pairs_missing": 0,
+      "gnnexplainer_D_n": 50,
+      "pgexplainer_D_n": 50,
+      "gnnexplainer_D_realizations": 89,
+      "pgexplainer_D_realizations": 89,
+      "gnnexplainer_D_ci_low": 0.22794955357142854,
+      "pgexplainer_D_ci_low": 0.12603357324292233,
+      "gnnexplainer_D_ci_high": 0.37230651455026453,
+      "pgexplainer_D_ci_high": 0.24628925408657096,
+      "interval_scope": "unadjusted equal-scenario percentile 95% interval, conditional on the selected GATv2 and realized explainer fits; descriptive screen"
+    },
+    {
+      "condition": "loss_5",
+      "flip_rate": 0.24874118831822759,
+      "flip_ok": false,
+      "explainers_D_above_zero": "gnnexplainer,pgexplainer",
+      "passes_screen": false,
+      "prediction_flips": 247,
+      "prediction_valid_pairs": 993,
+      "prediction_scenarios": 331,
+      "prediction_pairs_attempted": 993,
+      "prediction_pairs_missing": 0,
+      "gnnexplainer_D_n": 79,
+      "pgexplainer_D_n": 79,
+      "gnnexplainer_D_realizations": 187,
+      "pgexplainer_D_realizations": 183,
+      "gnnexplainer_D_ci_low": 0.12010959790034155,
+      "pgexplainer_D_ci_low": 0.04767899301964765,
+      "gnnexplainer_D_ci_high": 0.20197455168776368,
+      "pgexplainer_D_ci_high": 0.09130834891879863,
+      "interval_scope": "unadjusted equal-scenario percentile 95% interval, conditional on the selected GATv2 and realized explainer fits; descriptive screen"
+    },
+    {
+      "condition": "loss_10",
+      "flip_rate": 0.48539778449144005,
+      "flip_ok": false,
+      "explainers_D_above_zero": "gnnexplainer,pgexplainer",
+      "passes_screen": false,
+      "prediction_flips": 482,
+      "prediction_valid_pairs": 993,
+      "prediction_scenarios": 331,
+      "prediction_pairs_attempted": 993,
+      "prediction_pairs_missing": 0,
+      "gnnexplainer_D_n": 71,
+      "pgexplainer_D_n": 70,
+      "gnnexplainer_D_realizations": 142,
+      "pgexplainer_D_realizations": 134,
+      "gnnexplainer_D_ci_low": 0.22106736483717113,
+      "pgexplainer_D_ci_low": 0.09521007181139231,
+      "gnnexplainer_D_ci_high": 0.3359072374059169,
+      "pgexplainer_D_ci_high": 0.16641887356779533,
+      "interval_scope": "unadjusted equal-scenario percentile 95% interval, conditional on the selected GATv2 and realized explainer fits; descriptive screen"
+    },
+    {
+      "condition": "loss_15",
+      "flip_rate": 0.6706948640483383,
+      "flip_ok": false,
+      "explainers_D_above_zero": "gnnexplainer,pgexplainer",
+      "passes_screen": false,
+      "prediction_flips": 666,
+      "prediction_valid_pairs": 993,
+      "prediction_scenarios": 331,
+      "prediction_pairs_attempted": 993,
+      "prediction_pairs_missing": 0,
+      "gnnexplainer_D_n": 58,
+      "pgexplainer_D_n": 54,
+      "gnnexplainer_D_realizations": 89,
+      "pgexplainer_D_realizations": 75,
+      "gnnexplainer_D_ci_low": 0.3776454456303594,
+      "pgexplainer_D_ci_low": 0.12588929711416197,
+      "gnnexplainer_D_ci_high": 0.5338276261174967,
+      "pgexplainer_D_ci_high": 0.23407536426684555,
+      "interval_scope": "unadjusted equal-scenario percentile 95% interval, conditional on the selected GATv2 and realized explainer fits; descriptive screen"
+    },
+    {
+      "condition": "case1",
+      "flip_rate": 0.5468277945619335,
+      "flip_ok": false,
+      "explainers_D_above_zero": "gnnexplainer,pgexplainer",
+      "passes_screen": false,
+      "prediction_flips": 181,
+      "prediction_valid_pairs": 331,
+      "prediction_scenarios": 331,
+      "prediction_pairs_attempted": 331,
+      "prediction_pairs_missing": 0,
+      "gnnexplainer_D_n": 46,
+      "pgexplainer_D_n": 46,
+      "gnnexplainer_D_realizations": 46,
+      "pgexplainer_D_realizations": 46,
+      "gnnexplainer_D_ci_low": 0.16299236542443063,
+      "pgexplainer_D_ci_low": 0.1154070672271866,
+      "gnnexplainer_D_ci_high": 0.32571493271221524,
+      "pgexplainer_D_ci_high": 0.19668243696911708,
+      "interval_scope": "unadjusted equal-scenario percentile 95% interval, conditional on the selected GATv2 and realized explainer fits; descriptive screen"
+    },
+    {
+      "condition": "case2",
+      "flip_rate": 0.256797583081571,
+      "flip_ok": false,
+      "explainers_D_above_zero": "gnnexplainer,pgexplainer",
+      "passes_screen": false,
+      "prediction_flips": 85,
+      "prediction_valid_pairs": 331,
+      "prediction_scenarios": 331,
+      "prediction_pairs_attempted": 331,
+      "prediction_pairs_missing": 0,
+      "gnnexplainer_D_n": 67,
+      "pgexplainer_D_n": 67,
+      "gnnexplainer_D_realizations": 67,
+      "pgexplainer_D_realizations": 67,
+      "gnnexplainer_D_ci_low": 0.1892461798152097,
+      "pgexplainer_D_ci_low": 0.04326274828738403,
+      "gnnexplainer_D_ci_high": 0.30602982113243304,
+      "pgexplainer_D_ci_high": 0.10604661650670721,
+      "interval_scope": "unadjusted equal-scenario percentile 95% interval, conditional on the selected GATv2 and realized explainer fits; descriptive screen"
+    }
+  ],
+  "subgroups": [
+    {
+      "explainer": "gnnexplainer",
+      "condition": "case1",
+      "definition": "rerouted",
+      "status": "descriptive",
+      "n_parent": 46,
+      "uc_D_undefined": 0,
+      "n_exposed": 5,
+      "n_comparison": 41,
+      "zones_exposed": "7;8",
+      "zones_comparison": "1;2;3;4;5;6;12;13;14;15;16;17;18;19;22;23;24",
+      "D_exposed": 0.17293650793650794,
+      "D_comparison": 0.25133081687959735
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "case1",
+      "definition": "near_switch",
+      "status": "descriptive",
+      "n_parent": 46,
+      "uc_D_undefined": 0,
+      "n_exposed": 8,
+      "n_comparison": 38,
+      "zones_exposed": "2;3;7;8;22;24",
+      "zones_comparison": "1;4;5;6;8;12;13;14;15;16;17;18;19;22;23",
+      "D_exposed": 0.314657738095238,
+      "D_comparison": 0.2276837928153717
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "case2",
+      "definition": "rerouted",
+      "status": "descriptive",
+      "n_parent": 67,
+      "uc_D_undefined": 0,
+      "n_exposed": 13,
+      "n_comparison": 54,
+      "zones_exposed": "20;21;22;23",
+      "zones_comparison": "1;2;3;4;5;6;7;8;12;13;14;15;16;17;18;19",
+      "D_exposed": 0.2996794871794872,
+      "D_comparison": 0.23242210464432683
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "case2",
+      "definition": "near_switch",
+      "status": "descriptive",
+      "n_parent": 67,
+      "uc_D_undefined": 0,
+      "n_exposed": 12,
+      "n_comparison": 55,
+      "zones_exposed": "13;15;19;20;21;22",
+      "zones_comparison": "1;2;3;4;5;6;7;8;12;13;14;15;16;17;18;19;20;22;23",
+      "D_exposed": 0.34980158730158734,
+      "D_comparison": 0.22270923520923522
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "case1",
+      "definition": "rerouted",
+      "status": "descriptive",
+      "n_parent": 46,
+      "uc_D_undefined": 0,
+      "n_exposed": 5,
+      "n_comparison": 41,
+      "zones_exposed": "7;8",
+      "zones_comparison": "1;2;3;4;5;6;12;13;14;15;16;17;18;19;22;23;24",
+      "D_exposed": 0.2566990857940935,
+      "D_comparison": 0.14375303955585667
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "case1",
+      "definition": "near_switch",
+      "status": "descriptive",
+      "n_parent": 46,
+      "uc_D_undefined": 0,
+      "n_exposed": 8,
+      "n_comparison": 38,
+      "zones_exposed": "2;3;7;8;22;24",
+      "zones_comparison": "1;4;5;6;8;12;13;14;15;16;17;18;19;22;23",
+      "D_exposed": 0.25184702294616923,
+      "D_comparison": 0.13585773334713783
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "case2",
+      "definition": "rerouted",
+      "status": "descriptive",
+      "n_parent": 67,
+      "uc_D_undefined": 0,
+      "n_exposed": 13,
+      "n_comparison": 54,
+      "zones_exposed": "20;21;22;23",
+      "zones_comparison": "1;2;3;4;5;6;7;8;12;13;14;15;16;17;18;19",
+      "D_exposed": 0.10076269241263881,
+      "D_comparison": 0.0673216248254753
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "case2",
+      "definition": "near_switch",
+      "status": "descriptive",
+      "n_parent": 67,
+      "uc_D_undefined": 0,
+      "n_exposed": 12,
+      "n_comparison": 55,
+      "zones_exposed": "13;15;19;20;21;22",
+      "zones_comparison": "1;2;3;4;5;6;7;8;12;13;14;15;16;17;18;19;20;22;23",
+      "D_exposed": 0.08594939420887564,
+      "D_comparison": 0.07116163657151751
+    }
+  ],
+  "mask_support": [
+    {
+      "explainer": "gnnexplainer",
+      "condition": "case1",
+      "records": 500,
+      "empty": 0,
+      "constant": 0,
+      "positive": 54427,
+      "zero_arcs": 42285,
+      "empty_rate": 0.0,
+      "constant_rate": 0.0,
+      "mean_positive_buses": 108.854
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "case2",
+      "records": 500,
+      "empty": 0,
+      "constant": 0,
+      "positive": 54448,
+      "zero_arcs": 42658,
+      "empty_rate": 0.0,
+      "constant_rate": 0.0,
+      "mean_positive_buses": 108.896
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "clean",
+      "records": 500,
+      "empty": 0,
+      "constant": 0,
+      "positive": 53611,
+      "zero_arcs": 42270,
+      "empty_rate": 0.0,
+      "constant_rate": 0.0,
+      "mean_positive_buses": 107.222
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "loss_10",
+      "records": 1500,
+      "empty": 0,
+      "constant": 0,
+      "positive": 156280,
+      "zero_arcs": 143021,
+      "empty_rate": 0.0,
+      "constant_rate": 0.0,
+      "mean_positive_buses": 104.18666666666667
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "loss_15",
+      "records": 1500,
+      "empty": 0,
+      "constant": 0,
+      "positive": 154361,
+      "zero_arcs": 149112,
+      "empty_rate": 0.0,
+      "constant_rate": 0.0,
+      "mean_positive_buses": 102.90733333333333
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "loss_5",
+      "records": 1500,
+      "empty": 0,
+      "constant": 0,
+      "positive": 158335,
+      "zero_arcs": 135714,
+      "empty_rate": 0.0,
+      "constant_rate": 0.0,
+      "mean_positive_buses": 105.55666666666667
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "noise_10",
+      "records": 1500,
+      "empty": 0,
+      "constant": 0,
+      "positive": 159617,
+      "zero_arcs": 130265,
+      "empty_rate": 0.0,
+      "constant_rate": 0.0,
+      "mean_positive_buses": 106.41133333333333
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "noise_3",
+      "records": 1500,
+      "empty": 0,
+      "constant": 0,
+      "positive": 160369,
+      "zero_arcs": 127931,
+      "empty_rate": 0.0,
+      "constant_rate": 0.0,
+      "mean_positive_buses": 106.91266666666667
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "noise_6",
+      "records": 1500,
+      "empty": 0,
+      "constant": 0,
+      "positive": 160063,
+      "zero_arcs": 129024,
+      "empty_rate": 0.0,
+      "constant_rate": 0.0,
+      "mean_positive_buses": 106.70866666666667
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "case1",
+      "records": 500,
+      "empty": 18,
+      "constant": 18,
+      "positive": 12651,
+      "zero_arcs": 103419,
+      "empty_rate": 0.036,
+      "constant_rate": 0.036,
+      "mean_positive_buses": 25.302
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "case2",
+      "records": 500,
+      "empty": 51,
+      "constant": 51,
+      "positive": 8261,
+      "zero_arcs": 111229,
+      "empty_rate": 0.102,
+      "constant_rate": 0.102,
+      "mean_positive_buses": 16.522
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "clean",
+      "records": 500,
+      "empty": 44,
+      "constant": 44,
+      "positive": 9303,
+      "zero_arcs": 108693,
+      "empty_rate": 0.088,
+      "constant_rate": 0.088,
+      "mean_positive_buses": 18.606
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "loss_10",
+      "records": 1500,
+      "empty": 273,
+      "constant": 273,
+      "positive": 16453,
+      "zero_arcs": 353368,
+      "empty_rate": 0.182,
+      "constant_rate": 0.182,
+      "mean_positive_buses": 10.968666666666667
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "loss_15",
+      "records": 1500,
+      "empty": 425,
+      "constant": 425,
+      "positive": 10691,
+      "zero_arcs": 365446,
+      "empty_rate": 0.2833333333333333,
+      "constant_rate": 0.2833333333333333,
+      "mean_positive_buses": 7.1273333333333335
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "loss_5",
+      "records": 1500,
+      "empty": 182,
+      "constant": 182,
+      "positive": 21966,
+      "zero_arcs": 340536,
+      "empty_rate": 0.12133333333333333,
+      "constant_rate": 0.12133333333333333,
+      "mean_positive_buses": 14.644
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "noise_10",
+      "records": 1500,
+      "empty": 20,
+      "constant": 20,
+      "positive": 37427,
+      "zero_arcs": 309345,
+      "empty_rate": 0.013333333333333334,
+      "constant_rate": 0.013333333333333334,
+      "mean_positive_buses": 24.951333333333334
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "noise_3",
+      "records": 1500,
+      "empty": 102,
+      "constant": 102,
+      "positive": 28905,
+      "zero_arcs": 324419,
+      "empty_rate": 0.068,
+      "constant_rate": 0.068,
+      "mean_positive_buses": 19.27
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "noise_6",
+      "records": 1500,
+      "empty": 65,
+      "constant": 65,
+      "positive": 31479,
+      "zero_arcs": 319753,
+      "empty_rate": 0.043333333333333335,
+      "constant_rate": 0.043333333333333335,
+      "mean_positive_buses": 20.986
+    }
+  ],
+  "coverage": [
+    {
+      "explainer": "gnnexplainer",
+      "condition": "noise_3",
+      "uc_draws": 172,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 73,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "noise_6",
+      "uc_draws": 132,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 67,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "noise_10",
+      "uc_draws": 89,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 50,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "loss_5",
+      "uc_draws": 187,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 79,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "loss_10",
+      "uc_draws": 142,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 71,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "loss_15",
+      "uc_draws": 89,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 58,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "case1",
+      "uc_draws": 46,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 46,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    },
+    {
+      "explainer": "gnnexplainer",
+      "condition": "case2",
+      "uc_draws": 67,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 67,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "noise_3",
+      "uc_draws": 172,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 73,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "noise_6",
+      "uc_draws": 132,
+      "undefined_T_all_UC": 1,
+      "defined_D_scenarios": 67,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 1
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "noise_10",
+      "uc_draws": 89,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 50,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "loss_5",
+      "uc_draws": 187,
+      "undefined_T_all_UC": 4,
+      "defined_D_scenarios": 79,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 4
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "loss_10",
+      "uc_draws": 142,
+      "undefined_T_all_UC": 8,
+      "defined_D_scenarios": 70,
+      "undefined_D_scenarios": 1,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 7
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "loss_15",
+      "uc_draws": 89,
+      "undefined_T_all_UC": 14,
+      "defined_D_scenarios": 54,
+      "undefined_D_scenarios": 4,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 7
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "case1",
+      "uc_draws": 46,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 46,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    },
+    {
+      "explainer": "pgexplainer",
+      "condition": "case2",
+      "uc_draws": 67,
+      "undefined_T_all_UC": 0,
+      "defined_D_scenarios": 67,
+      "undefined_D_scenarios": 0,
+      "exported_pair_ledger_scope": "UC scenarios with defined D",
+      "exported_uc_draws_undefined": 0
+    }
+  ],
+  "elapsed_seconds": 16.536441416013986,
+  "source_archive_preserved": true,
+  "all_extracted_files_match_original_archive": 2286,
+  "original_executed_notebook_preserved": true
+}

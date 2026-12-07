@@ -1,0 +1,7 @@
+stage,seconds,peak_rss_mb
+simulation,4.83,334.2
+model training,2.37,334.2
+test predictions,0.46,334.2
+pgexplainer fitting,5.1,334.2
+explanations,27.33,334.2
+analysis,25.72,334.2

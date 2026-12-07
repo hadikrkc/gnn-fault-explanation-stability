@@ -1,0 +1,17 @@
+[
+  {
+    "started_utc": "2026-11-16T16:01:19.553201+00:00",
+    "python": "3.12.14",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "torch": "2.15.0",
+    "torch_geometric": "2.6.1",
+    "cuda": false,
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "statsmodels": "0.15.0",
+    "OpenDSSDirect.py": "0.9.4",
+    "dss-python": "0.15.7"
+  }
+]
