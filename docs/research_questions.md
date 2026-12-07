@@ -24,3 +24,7 @@ One shared experiment grid (Section 6) answers all seven questions. Each comes w
 *Hypothesis H7:* the main effects keep their direction across these settings but change in size.
 
 P12 reference: Chen et al., Fault Location in Power Distribution Systems via Deep Graph Convolutional Networks, DOI: https://doi.org/10.1109/JSAC.2019.2951964
+
+## Excerpt context
+
+The section numbers and citation marker in the question/hypothesis block above are retained verbatim from proposal section4; the complete proposal is not part of this software release. Its Section6 experiment grid is described in the public [methods](methods.md) and exact run manifests under results/full_run/manifest/. The P12 reference is resolved to the DOI above. No question or hypothesis was changed for this excerpt.

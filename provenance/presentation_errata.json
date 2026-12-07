@@ -7,5 +7,15 @@
   "new_footer_sentence": "Field references are undefined when requested sizes exceed two-hop field capacity.",
   "source_diff_only_two_strings": true,
   "data_hashes_unchanged": true,
-  "scope": "Presentation only; no refitting, resampling, new model execution or source-result overwrite."
+  "scope": "Presentation only; no refitting, resampling, new model execution or source-result overwrite.",
+  "reviewed_notebook_sha256_scope": "Historical P3-18 reviewed notebook before public introductory privacy/documentation edits; not the shipped derivative hash.",
+  "public_reviewed_notebook": {
+    "path": "notebooks/executed/thesis_experiments.kaggle.reviewed.ipynb",
+    "sha256": "0c74068365abf02b346cfe5fc56917a94b623a099997762dfd76d756b22224b1",
+    "reexecuted": false,
+    "additional_edits": [
+      "student identifier removed",
+      "private design-note pointers replaced with public documentation links"
+    ]
+  }
 }
