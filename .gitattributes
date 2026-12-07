@@ -1,2 +1,5 @@
 # Preserve release file bytes and provenance hashes on every platform.
 * -text
+
+# Original EPRI files retain upstream whitespace as well as line endings.
+feeders/ieee123/** -whitespace
