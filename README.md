@@ -14,7 +14,7 @@ The completed 2 December 2026 full run is the sole numerical source. It produced
 
 Open notebooks/thesis_experiments.ipynb on Kaggle, enable Internet, keep full scale and run all on CPU. Start with notebooks/thesis_experiments.smoke.ipynb for a reduced development check. Remote Dataset backup is optional and disabled in these public reproduction copies; no token is required unless you explicitly enable that service. Full execution takes several hours. Results from smoke are not paper evidence.
 
-For local use, create an isolated Python 3.12+ environment, run `python -m pip install -e .`, then `python scripts/run_pipeline.py --scale smoke --output runs/smoke/thesis_results`. Choose full deliberately to execute the full experiment. The observed Kaggle stack used Python 3.13.18, torch 2.11.0+cpu and PyG 2.6.1; the complete observed record is in [kaggle_environment.json](provenance/kaggle_environment.json). Portable dependencies are not a complete numerical-reproduction lock; other environments may change individual results.
+For local use on macOS/Linux, create an isolated Python 3.12+ environment, run `python -m pip install -e .`, then `python scripts/run_pipeline.py --scale smoke --output runs/smoke/thesis_results`. Choose full deliberately to execute the full experiment. The observed Kaggle stack used Python 3.13.18, torch 2.11.0+cpu and PyG 2.6.1; the complete observed record is in [kaggle_environment.json](provenance/kaggle_environment.json). Portable dependencies are not a complete numerical-reproduction lock; other environments may change individual results.
 
 ## Results and checks
 
