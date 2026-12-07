@@ -8,4 +8,4 @@ The executed notebook distributed here is explicitly a post-execution presentati
 
 Run the standalone full or smoke notebook on Kaggle CPU with Internet enabled. Smoke is a development check and cannot be used as paper evidence. Alternatively install the package in an isolated Python environment and run `python scripts/run_pipeline.py --scale smoke`; select full deliberately for the multi-hour experiment. This command uses no remote checkpoint service. Never write a new run over the published result folder.
 
-The existing scientific audit passed 96/96 checks on the full run. Package verification is separate and does not rerun training or explanations. Use `python scripts/verify_repository.py` for hashes, notebooks, manifests, sources and archive integrity; use `python -m pytest tests -q` for implementation tests.
+The separate numerical reconstruction audit passed 96/96 checks on the full run. Package verification is separate and does not rerun training or explanations. Use `python scripts/verify_repository.py` for hashes, notebooks, manifests, sources and archive integrity; use `python -m pytest tests -q` for implementation tests.

@@ -8,7 +8,7 @@ Version 1.0.0. Zenodo DOI **reserved, not yet published**: `10.5281/zenodo.24930
 
 GATv2 with fixed zone pooling is explained by GNNExplainer and PGExplainer on the IEEE 123 distribution feeder. Feature-matched MLP and majority prediction references, matched ranking controls and an architectural field reference provide context. Seven research questions address noise, PMU loss, topology, prediction/explanation change, agreement, proximity and sensitivity. Their full unchanged wording is in [research_questions.md](docs/research_questions.md).
 
-The completed 2 December 2026 full run is the sole numerical source. It produced 21,000 mask records for 100 preselected held-out scenarios. The independent scientific audit passed 96/96 checks. All primary excess-loss effects were positive, but H4 was unsupported, topology exposure groups were underpowered, clean MLP accuracy exceeded GATv2, and explanation stability did not establish overall explanation quality. Read the [bounded findings](docs/findings.md) and [methods](docs/methods.md).
+The completed 2 December 2026 full run is the sole numerical source. It produced 21,000 mask records for 100 preselected held-out scenarios. The separate numerical reconstruction audit passed 96/96 checks. All primary excess-loss effects were positive, but H4 was unsupported, topology exposure groups were underpowered, clean MLP accuracy exceeded GATv2, and explanation stability did not establish overall explanation quality. Read the [bounded findings](docs/findings.md) and [methods](docs/methods.md).
 
 ## Reproduce
 
