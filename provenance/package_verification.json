@@ -1,7 +1,7 @@
 {
-  "passed": 31,
-  "total": 31,
-  "draft": true,
+  "passed": 34,
+  "total": 34,
+  "draft": false,
   "checks": [
     {
       "name": "manifest file set matches package",
@@ -157,9 +157,24 @@
       "name": "no literature, submission, environment or private history folders",
       "passed": true,
       "detail": null
+    },
+    {
+      "name": "authorship metadata present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nonempty confirmed creators",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reserved release DOI correctly cited",
+      "passed": true,
+      "detail": null
     }
   ],
-  "files": 205,
-  "bytes": 65333403,
+  "files": 207,
+  "bytes": 65337714,
   "scope": "Package/source/record integrity only; no scientific experiment rerun."
 }

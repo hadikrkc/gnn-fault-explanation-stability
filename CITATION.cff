@@ -1,0 +1,29 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If you use this software or its generated results, cite this version. The DOI is reserved until the linked Zenodo record is published.",
+  "type": "software",
+  "title": "GNN explanation stability for power-grid fault localization: code and verified Kaggle results",
+  "authors": [
+    {
+      "family-names": "Kirkici",
+      "given-names": "Abdulhadi"
+    }
+  ],
+  "version": "1.0.0",
+  "date-released": "2026-12-11",
+  "doi": "10.5281/zenodo.24930846",
+  "url": "https://github.com/hadikrkc/gnn-fault-explanation-stability",
+  "repository-code": "https://github.com/hadikrkc/gnn-fault-explanation-stability",
+  "license": [
+    "MIT",
+    "CC-BY-4.0"
+  ],
+  "abstract": "Code and completed Kaggle results for a bounded evaluation of GNNExplainer and PGExplainer on a selected GATv2 fault-zone localizer under measurement noise, missing PMUs and reconfiguration of the IEEE 123-bus feeder. Software is MIT-licensed; generated results and figures are CC BY 4.0; original EPRI inputs retain their original notices. This software/results release is separate from manuscript submission or acceptance.",
+  "keywords": [
+    "graph neural networks",
+    "explainability",
+    "fault localization",
+    "power distribution",
+    "reproducibility"
+  ]
+}

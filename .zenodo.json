@@ -1,0 +1,30 @@
+{
+  "title": "GNN explanation stability for power-grid fault localization: code and verified Kaggle results",
+  "upload_type": "software",
+  "description": "<p>Code and verified results for evaluating the stability of post hoc graph neural network explanations for fault-zone localization under measurement noise, missing PMUs and feeder reconfiguration.</p><p>The study explains a selected GATv2 predictor using GNNExplainer and PGExplainer on the IEEE 123-bus distribution feeder, with feature-matched MLP and majority prediction references and explicit ranking/architectural controls. The completed 2 December 2026 Kaggle CPU run is the sole numerical source. It contains 21,000 mask records for 100 preselected held-out scenarios. A separate numerical reconstruction audit passed 96/96 checks; this release does not claim an independent full rerun.</p><p>The release preserves negative and conditional findings: the H4 aggregate screen was unsupported; topology exposure groups did not meet the inferential sample guardrail; clean MLP accuracy exceeded GATv2; and explanation stability alone does not establish physical correctness or overall explanation quality. The experiment is conditional on one selected prediction checkpoint and one feeder.</p><p>The package includes source code, standalone full/smoke reproduction notebooks, a disclosed executed presentation derivative, immutable original result ZIP, tables, figures, configuration/environment/provenance records and implementation tests. Presentation corrections are documented separately from original numerical artifacts. Smoke outputs are development fixtures only. No manuscript draft, third-party literature PDFs, student submission files or credentials are included.</p><p>Licenses: original project software MIT; generated results and figures CC BY 4.0; third-party EPRI feeder files retain original notices. See LICENSE and LICENSE-DATA.md. This software/results record is distinct from journal submission or acceptance.</p>",
+  "creators": [
+    {
+      "name": "Kirkici, Abdulhadi"
+    }
+  ],
+  "publication_date": "2026-12-11",
+  "version": "1.0.0",
+  "doi": "10.5281/zenodo.24930846",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "graph neural networks",
+    "explainability",
+    "fault localization",
+    "power distribution",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/hadikrkc/gnn-fault-explanation-stability/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Current creator list confirmed by the author on 11 December 2026. See LICENSE-DATA.md for generated-data CC BY 4.0 scope and retained third-party EPRI notices. This is the software/results release; authorship metadata can be revised after supervisor review."
+}

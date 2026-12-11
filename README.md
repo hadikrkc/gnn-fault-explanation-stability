@@ -2,7 +2,7 @@
 
 Code and verified Kaggle results for evaluating post hoc explanations of a graph fault-zone localizer under measurement noise, missing PMUs and feeder reconfiguration.
 
-Version 1.0.0. Zenodo DOI **reserved, not yet published**: `10.5281/zenodo.24930846`. The record will register the DOI only after publication. This software release is separate from journal submission or acceptance. Authorship is being confirmed before publication.
+Version 1.0.0. Zenodo DOI **reserved, not yet published**: `10.5281/zenodo.24930846`. The record will register the DOI only after publication. This software release is separate from journal submission or acceptance. Current release author: **Abdulhadi Kirkici**. Author metadata may be revised after supervisor review.
 
 ## Study
 
@@ -31,4 +31,4 @@ Run `python scripts/verify_repository.py` without training to verify package int
 
 ## License and citation
 
-Software: [MIT](LICENSE). Generated results/figures: [CC BY 4.0](LICENSE-DATA.md). Third-party EPRI files retain their original license. No third-party literature PDFs, student submission files or credentials are included. Cite the final release using CITATION.cff once its authorship/publication metadata is complete. Target journal fit does not imply acceptance.
+Software: [MIT](LICENSE). Generated results/figures: [CC BY 4.0](LICENSE-DATA.md). Third-party EPRI files retain their original license. No third-party literature PDFs, student submission files or credentials are included. Cite this software/results version using [CITATION.cff](CITATION.cff). The reserved DOI becomes resolvable after Zenodo publication; until then the GitHub version URL identifies the release. Target journal fit does not imply acceptance.
