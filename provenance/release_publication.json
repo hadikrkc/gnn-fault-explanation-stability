@@ -1,0 +1,25 @@
+{
+  "verified_on": "2026-12-11",
+  "author": "Abdulhadi Kirkici",
+  "release_version": "1.0.0",
+  "release_commit": "99da48b305681123dacf349d1e3ae83bedcf4548",
+  "github_release": "https://github.com/hadikrkc/gnn-fault-explanation-stability/releases/tag/v1.0.0",
+  "github_visibility": "public",
+  "zenodo_record": "https://zenodo.org/records/24930846",
+  "doi": "10.5281/zenodo.24930846",
+  "concept_doi": "10.5281/zenodo.24930845",
+  "zenodo_state": "done",
+  "zenodo_submitted": true,
+  "archive": "gnn-fault-explanation-stability-1.0.0.zip",
+  "bytes": 46084917,
+  "sha256": "46d08a540bd6e53361921751477c3e21193a45feca7d601fdcb6d7f0ad83265d",
+  "zenodo_md5": "md5:925b0c393e1a5245c81bc467a1431eaf",
+  "public_downloads_match": {
+    "github": true,
+    "zenodo": true
+  },
+  "doi_http_status": 200,
+  "doi_resolved_to": "https://zenodo.org/records/24930846",
+  "publication_scope": "Software and verified results only; no manuscript publication or new experiment.",
+  "snapshot_note": "Archived v1.0.0 metadata was prepared with a reserved DOI immediately before Zenodo publication. Release tag and ZIP are unchanged; current repository records publication status."
+}

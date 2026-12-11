@@ -2,7 +2,9 @@
 
 Code and verified Kaggle results for evaluating post hoc explanations of a graph fault-zone localizer under measurement noise, missing PMUs and feeder reconfiguration.
 
-Version 1.0.0. Zenodo DOI **reserved, not yet published**: `10.5281/zenodo.24930846`. The record will register the DOI only after publication. This software release is separate from journal submission or acceptance. Current release author: **Abdulhadi Kirkici**. Author metadata may be revised after supervisor review.
+Version **1.0.0**. [Zenodo DOI: 10.5281/zenodo.24930846](https://doi.org/10.5281/zenodo.24930846), published 11 December 2026. [GitHub release](https://github.com/hadikrkc/gnn-fault-explanation-stability/releases/tag/v1.0.0). Current release author: **Abdulhadi Kirkici**. Author metadata may be revised after supervisor review. This software/results release is separate from journal submission or acceptance.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24930846.svg)](https://doi.org/10.5281/zenodo.24930846)
 
 ## Study
 
@@ -31,4 +33,4 @@ Run `python scripts/verify_repository.py` without training to verify package int
 
 ## License and citation
 
-Software: [MIT](LICENSE). Generated results/figures: [CC BY 4.0](LICENSE-DATA.md). Third-party EPRI files retain their original license. No third-party literature PDFs, student submission files or credentials are included. Cite this software/results version using [CITATION.cff](CITATION.cff). The reserved DOI becomes resolvable after Zenodo publication; until then the GitHub version URL identifies the release. Target journal fit does not imply acceptance.
+Software: [MIT](LICENSE). Generated results/figures: [CC BY 4.0](LICENSE-DATA.md). Third-party EPRI files retain their original license. No third-party literature PDFs, student submission files or credentials are included. Cite this software/results version using [CITATION.cff](CITATION.cff). The DOI resolves to the published version. Both unauthenticated public ZIP downloads match SHA-256 `46d08a540bd6e53361921751477c3e21193a45feca7d601fdcb6d7f0ad83265d`; see [publication verification](provenance/release_publication.json). The frozen v1.0.0 archive was prepared immediately before DOI registration and retains its packaging-time reserved-DOI wording. Its release tag and ZIP have not been replaced. Target journal fit does not imply acceptance.

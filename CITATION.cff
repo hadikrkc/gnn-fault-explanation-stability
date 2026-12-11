@@ -1,6 +1,6 @@
 {
   "cff-version": "1.2.0",
-  "message": "If you use this software or its generated results, cite this version. The DOI is reserved until the linked Zenodo record is published.",
+  "message": "If you use this software or its generated results, cite this version using the published Zenodo DOI.",
   "type": "software",
   "title": "GNN explanation stability for power-grid fault localization: code and verified Kaggle results",
   "authors": [

@@ -9,3 +9,7 @@ The executed notebook distributed here is explicitly a post-execution presentati
 Run the standalone full or smoke notebook on Kaggle CPU with Internet enabled. Smoke is a development check and cannot be used as paper evidence. Alternatively install the package in an isolated Python environment and run `python scripts/run_pipeline.py --scale smoke`; select full deliberately for the multi-hour experiment. This command uses no remote checkpoint service. Never write a new run over the published result folder.
 
 The separate numerical reconstruction audit passed 96/96 checks on the full run. Package verification is separate and does not rerun training or explanations. Use `python scripts/verify_repository.py` for hashes, notebooks, manifests, sources and archive integrity; use `python -m pytest tests -q` for implementation tests.
+
+## Published version
+
+Version 1.0.0 is openly available at https://doi.org/10.5281/zenodo.24930846 and the matching GitHub release. Public downloads from both services match the same release ZIP SHA-256; see provenance/release_publication.json. The DOI identifies software and results, not a published manuscript. The archived package was prepared with a pre-reserved DOI just before publication; its unchanged packaging-time wording does not describe the current DOI status.

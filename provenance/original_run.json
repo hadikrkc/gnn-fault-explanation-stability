@@ -30,7 +30,7 @@
     "F7.1 footer: same policy; corrected separate PDF/PNG"
   ],
   "doi": "10.5281/zenodo.24930846",
-  "doi_status": "RESERVED, NOT YET PUBLISHED",
+  "doi_status": "PUBLISHED; public DOI and matching GitHub/Zenodo ZIP downloads verified on 2026-12-11",
   "github_expected": "https://github.com/hadikrkc/gnn-fault-explanation-stability",
   "public_documentation_pointers_updated": true
 }
